@@ -3,7 +3,7 @@
 **Phase I, Genesis.** Identity, planet, civilization, production, construction, research, two playable
 eras plus the threshold of the third, history, Signal (text posts, replies, reposts, quotes, explore), in-app notifications, moderation basics.
 
-**Phase II, Connection.** Ably messaging, image posts with media validation, polls, reposts and quotes,
+**Phase II, Connection.** Ably messaging, image posts with media validation, polls,
 push delivery, exploration, resource exchange with a clearly labelled system market.
 
 **Phase III, Civilization.** Residency, immigration, businesses, employment, taxation, delegated
