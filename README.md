@@ -51,10 +51,11 @@ keep up.
 ## How it works
 
 ```mermaid
-flowchart LR
-  A["Flutter app<br/>Riverpod, GoRouter"] -- "RPC over HTTPS" --> B["public<br/>entry points, row-level security"]
-  B --> C["sim<br/>simulation and ledger, not exposed"]
-  C --> D[("PostgreSQL")]
+flowchart TB
+  A["Flutter app"] -- "RPC over HTTPS" --> B
+  subgraph P["PostgreSQL"]
+    B["public: entry points, row-level security"] --> C["sim: simulation and ledger, not exposed"]
+  end
 ```
 
 - **The server decides.** The app has no write access to any table, and no request accepts a balance, rate or time from the client.
